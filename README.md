@@ -1,4 +1,4 @@
-<div align="center"> 
+<div align="center">  
 
 # TriageGrid 🏥
 ### AI-Powered Clinical Triage & Multilingual Care-Navigation Platform
