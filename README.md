@@ -2,7 +2,7 @@
 
 # TriageGrid 🏥
 ### AI-Powered Clinical Triage & Multilingual Care-Navigation Platform
-**Built for the CareCompass Challenge · IIIT-Delhi Hackathon**
+**Built for the CareCompass Challenge · IIIT-Delhi Hackathon** 
 
 [![Python 3.10+](https://img.shields.io/badge/Python-3.10+-3776AB?logo=python&logoColor=white)](https://www.python.org/)
 [![FastAPI](https://img.shields.io/badge/FastAPI-0.115+-009688?logo=fastapi&logoColor=white)](https://fastapi.tiangolo.com/)
